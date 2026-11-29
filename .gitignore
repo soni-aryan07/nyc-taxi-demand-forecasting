@@ -1,0 +1,21 @@
+# Trip data and generated outputs (too large for GitHub)
+data/*.parquet
+output/
+hourly_demand_local.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Cloud credentials: never commit these
+*credentials*.json
+service-account*.json
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
