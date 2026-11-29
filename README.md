@@ -103,7 +103,6 @@ Without uv: `pip install -r requirements.txt` in a virtual environment, then run
 │   ├── README.md                    # download links (trip data is not committed)
 │   └── taxi_zone_lookup.csv
 ├── images/                          # figures used in this README
-└── docs/                            # original university report (optional)
 ```
 
 ## Author
